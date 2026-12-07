@@ -9,6 +9,7 @@ The R6220's `mini_httpd` web server fails to enforce authentication when the que
 **Chain:** authentication bypass → `setup.cgi` → `vpn_connect` → command injection → `telnetd`
 
 ## Demo
+<img width="960" height="513" alt="image" src="https://github.com/user-attachments/assets/deb3d1d4-c7f6-4ed0-a17a-70c41bd2f3b4" />
 
 ## Usage
 
