@@ -25,8 +25,3 @@ The exploit starts `telnetd` on the target. On success, connect with:
 ```
 nc <target_ip> 23
 ```
-
-## Requirements
-
-- Python 3
-- `requests` (`pip install requests`)
